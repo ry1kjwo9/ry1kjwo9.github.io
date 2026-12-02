@@ -1,0 +1,1076 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>父耕女儿_父女农耕生活记录_田园亲子日常视频</title>
+<meta name="description" content="父耕女儿是一档记录父女共同耕作的田园生活视频企划，收录四季农事记录、父女协作日常与乡村手艺内容。适合喜欢农耕生活、亲子记录与田园慢综艺的观众长期追看。">
+<meta name="keywords" content="田园生活视频,父女农耕记录,乡村手艺,农事四季,亲子慢综艺">
+<style>
+:root{
+  --soil:#3d2b1f;
+  --soil-2:#5a4030;
+  --leaf:#4a6b3a;
+  --leaf-2:#6f8f56;
+  --grain:#c9a227;
+  --grain-2:#e3c766;
+  --clay:#b5654a;
+  --paper:#faf6ee;
+  --paper-2:#f2ebdd;
+  --panel:#ffffff;
+  --line:#e2d8c6;
+  --text:#2c2418;
+  --text-2:#6b5f4d;
+  --text-3:#93866f;
+  --radius:14px;
+  --radius-sm:8px;
+  --shadow:0 2px 10px rgba(61,43,31,.07);
+  --shadow-lg:0 10px 30px rgba(61,43,31,.12);
+  --ann-h:40px;
+  --head-h:64px;
+  --maxw:1320px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--text);
+  line-height:1.75;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;color:var(--soil)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--grain);outline-offset:2px;border-radius:4px}
+
+/* 吸顶公告条 + 页头 */
+.sticky-wrap{position:sticky;top:0;z-index:100}
+.announce{
+  height:var(--ann-h);
+  background:linear-gradient(90deg,var(--soil),var(--soil-2));
+  color:#f4ecdc;
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;letter-spacing:.02em;
+  padding:0 16px;overflow:hidden;
+}
+.announce b{color:var(--grain-2);font-weight:700;margin:0 6px}
+.announce .dot{width:6px;height:6px;border-radius:50%;background:var(--grain-2);display:inline-block;margin-right:8px;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.site-head{
+  background:rgba(250,246,238,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  height:var(--head-h);
+}
+.head-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 24px;
+  height:100%;display:flex;align-items:center;gap:28px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.brand svg{width:36px;height:36px}
+.brand-name{font-size:20px;font-weight:800;color:var(--soil);letter-spacing:.04em}
+.nav{display:flex;gap:22px;flex:1;font-size:14.5px;font-weight:500}
+.nav a{color:var(--text-2);padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+.nav a:hover{color:var(--leaf);border-color:var(--leaf-2)}
+.head-search{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.head-search input{
+  width:170px;padding:7px 12px;border:1px solid var(--line);border-radius:20px;
+  background:var(--panel);font-size:13px;color:var(--text);
+}
+.head-search input::placeholder{color:var(--text-3)}
+.head-search input:focus{outline:none;border-color:var(--leaf-2);box-shadow:0 0 0 3px rgba(111,143,86,.15)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:15px;color:var(--soil)}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#f7f1e3 0%,#ede3cf 55%,#e5d9c1 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:64px 24px 72px;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;
+  position:relative;z-index:2;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--panel);border:1px solid var(--line);
+  padding:6px 14px;border-radius:20px;font-size:12.5px;color:var(--leaf);
+  font-weight:600;margin-bottom:20px;box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:52px;letter-spacing:.06em;color:var(--soil);
+  margin-bottom:20px;font-weight:800;
+}
+.hero h1 .hl{color:var(--leaf);position:relative}
+.hero h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:10px;background:rgba(201,162,39,.35);z-index:-1;border-radius:2px}
+.hero-desc{font-size:16px;color:var(--text-2);max-width:480px;margin-bottom:28px;line-height:1.85}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 24px;border-radius:30px;font-size:14.5px;font-weight:600;
+  border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--leaf);color:#fdfbf4;box-shadow:0 4px 14px rgba(74,107,58,.28)}
+.btn-primary:hover{background:var(--soil);transform:translateY(-1px)}
+.btn-ghost{background:var(--panel);color:var(--soil);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--leaf-2);color:var(--leaf)}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;filter:drop-shadow(0 18px 30px rgba(61,43,31,.15))}
+.hero-stats{
+  display:flex;gap:28px;margin-top:32px;flex-wrap:wrap;
+}
+.hero-stat b{display:block;font-size:24px;color:var(--soil);font-weight:800;letter-spacing:.02em}
+.hero-stat span{font-size:12.5px;color:var(--text-3)}
+
+/* 布局主容器 */
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.layout{
+  display:grid;
+  grid-template-columns:176px minmax(0,1fr) 248px;
+  gap:32px;
+  padding-top:40px;padding-bottom:56px;
+  align-items:start;
+}
+.layout-side{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 20px)}
+section[id],div[id]{scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 20px)}
+
+/* 侧栏频道 */
+.side-box{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 16px;box-shadow:var(--shadow);margin-bottom:20px;
+}
+.side-title{
+  font-size:13px;font-weight:700;color:var(--leaf);letter-spacing:.08em;
+  margin-bottom:12px;display:flex;align-items:center;gap:6px;
+}
+.side-title::before{content:"";width:4px;height:14px;background:var(--grain);border-radius:2px}
+.chan-list li a{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:8px 8px;border-radius:var(--radius-sm);font-size:14px;color:var(--text-2);
+  transition:.18s;
+}
+.chan-list li a:hover{background:var(--paper-2);color:var(--leaf)}
+.chan-list .cnt{font-size:11px;color:var(--text-3);background:var(--paper-2);padding:1px 7px;border-radius:10px}
+.chan-list li a:hover .cnt{background:var(--grain-2);color:var(--soil)}
+
+/* 右栏 */
+.hot-list li{
+  display:flex;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px;
+}
+.hot-list li:last-child{border-bottom:none}
+.hot-list .no{
+  flex-shrink:0;width:20px;height:20px;border-radius:5px;background:var(--paper-2);
+  color:var(--text-3);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;
+  margin-top:3px;
+}
+.hot-list li:nth-child(1) .no{background:var(--clay);color:#fff}
+.hot-list li:nth-child(2) .no{background:var(--grain);color:#fff}
+.hot-list li:nth-child(3) .no{background:var(--leaf-2);color:#fff}
+.hot-list .t{color:var(--text);line-height:1.5}
+.hot-list .m{font-size:11.5px;color:var(--text-3);margin-top:2px}
+
+.timeline-mini li{
+  position:relative;padding:0 0 14px 16px;border-left:2px solid var(--line);
+  font-size:13px;
+}
+.timeline-mini li:last-child{border-left-color:transparent;padding-bottom:0}
+.timeline-mini li::before{
+  content:"";position:absolute;left:-5px;top:5px;width:8px;height:8px;border-radius:50%;
+  background:var(--grain-2);border:2px solid var(--panel);
+}
+.timeline-mini .d{font-size:11.5px;color:var(--text-3);display:block}
+
+/* 主内容 */
+.sec{margin-bottom:48px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.sec-head h2{
+  font-size:23px;color:var(--soil);letter-spacing:.03em;position:relative;padding-left:16px;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:6px;bottom:6px;width:6px;
+  background:linear-gradient(var(--leaf),var(--leaf-2));border-radius:3px;
+}
+.sec-head .sub{font-size:13px;color:var(--text-3);margin-top:4px}
+.sec-more{font-size:13px;color:var(--leaf);font-weight:600}
+.sec-more:hover{text-decoration:underline}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 30px;box-shadow:var(--shadow);font-size:15px;color:var(--text-2);
+}
+.overview p{margin:0 0 14px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--soil)}
+.ov-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding-top:18px;border-top:1px dashed var(--line)}
+.chip{
+  font-size:12.5px;padding:4px 12px;border-radius:16px;background:var(--paper-2);
+  color:var(--text-2);border:1px solid transparent;transition:.18s;
+}
+.chip:hover{background:var(--grain-2);color:var(--soil)}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.24s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--grain-2)}
+.card-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-2)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;top:10px;left:10px;background:rgba(61,43,31,.82);color:#f4ecdc;
+  font-size:11.5px;padding:3px 10px;border-radius:12px;backdrop-filter:blur(4px);
+}
+.card-body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:16.5px;margin-bottom:8px;color:var(--soil)}
+.card-body p{font-size:13.5px;color:var(--text-2);flex:1;margin:0 0 12px;line-height:1.65}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{font-size:11.5px;color:var(--leaf);background:rgba(111,143,86,.12);padding:2px 9px;border-radius:10px}
+.card-meta{display:flex;justify-content:space-between;font-size:12px;color:var(--text-3);padding-top:10px;border-top:1px dashed var(--line)}
+.card-meta .score{color:var(--clay);font-weight:700}
+
+/* 最新更新列表 */
+.update-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.update-item{display:flex;gap:16px;padding:15px 20px;border-bottom:1px solid var(--line);align-items:flex-start;transition:.18s}
+.update-item:last-child{border-bottom:none}
+.update-item:hover{background:var(--paper-2)}
+.update-time{flex-shrink:0;width:76px;font-size:12px;color:var(--leaf);font-weight:600;padding-top:2px}
+.update-main{flex:1;min-width:0}
+.update-main h4{font-size:14.5px;color:var(--soil);margin-bottom:3px}
+.update-main p{font-size:13px;color:var(--text-3);margin:0}
+.update-type{flex-shrink:0;font-size:11.5px;padding:2px 9px;border-radius:10px;background:var(--paper-2);color:var(--text-2)}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cat-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:18px 14px;text-align:center;transition:.2s;display:block;
+}
+.cat-card:hover{background:var(--leaf);border-color:var(--leaf);color:#fdfbf4;transform:translateY(-2px)}
+.cat-card:hover .cat-name,.cat-card:hover .cat-desc{color:#fdfbf4}
+.cat-icon{font-size:22px;margin-bottom:6px;display:block}
+.cat-name{font-size:14.5px;font-weight:700;color:var(--soil);display:block;margin-bottom:2px}
+.cat-desc{font-size:11.5px;color:var(--text-3)}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:32px 36px;box-shadow:var(--shadow);
+}
+.article h3{
+  font-size:19px;color:var(--soil);margin:28px 0 12px;padding-left:14px;position:relative;
+}
+.article h3:first-child{margin-top:0}
+.article h3::before{
+  content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;
+  background:var(--grain);border-radius:2px;
+}
+.article p{margin:0 0 14px;color:var(--text-2);font-size:15px;line-height:1.85}
+.article ul{margin:0 0 16px;padding-left:0}
+.article ul li{
+  position:relative;padding-left:22px;margin-bottom:8px;color:var(--text-2);font-size:14.5px;
+}
+.article ul li::before{
+  content:"";position:absolute;left:6px;top:10px;width:6px;height:6px;border-radius:50%;background:var(--leaf-2);
+}
+.article .quote{
+  border-left:3px solid var(--grain);background:var(--paper-2);
+  padding:14px 18px;border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  font-size:14px;color:var(--text-2);margin:18px 0;
+}
+.article .quote b{color:var(--soil)}
+
+/* 体验指南 步骤 */
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:18px 20px;display:flex;gap:14px;box-shadow:var(--shadow);
+}
+.step-no{
+  flex-shrink:0;width:34px;height:34px;border-radius:50%;background:var(--leaf);color:#fdfbf4;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;
+}
+.step-body h4{font-size:15px;color:var(--soil);margin-bottom:4px}
+.step-body p{font-size:13px;color:var(--text-2);margin:0;line-height:1.6}
+
+/* FAQ */
+.faq{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  padding:16px 22px;font-size:15px;font-weight:600;color:var(--soil);
+  cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;
+  transition:.18s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:var(--paper-2)}
+.faq summary::after{content:"+";font-size:20px;color:var(--leaf);font-weight:400;transition:.2s;flex-shrink:0}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{padding:0 22px 18px;font-size:14px;color:var(--text-2);line-height:1.8}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 16px;box-shadow:var(--shadow);
+}
+.cmt-top{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.avatar{
+  width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:700;color:#fff;flex-shrink:0;
+}
+.cmt-name{font-size:13px;font-weight:600;color:var(--soil)}
+.cmt-date{font-size:11.5px;color:var(--text-3);margin-left:auto}
+.cmt p{font-size:13px;color:var(--text-2);margin:0;line-height:1.65}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.news-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;box-shadow:var(--shadow);transition:.2s;
+}
+.news-card:hover{border-color:var(--grain-2);box-shadow:var(--shadow-lg)}
+.news-card img{width:120px;height:100%;object-fit:cover;flex-shrink:0}
+.news-body{padding:14px 16px;flex:1;min-width:0}
+.news-body h4{font-size:14.5px;color:var(--soil);margin-bottom:5px;line-height:1.4}
+.news-body p{font-size:12.5px;color:var(--text-3);margin:0 0 8px;line-height:1.55}
+.news-date{font-size:11.5px;color:var(--leaf);font-weight:600}
+
+/* 相关推荐 标签索引 */
+.rec-tags{display:flex;flex-wrap:wrap;gap:10px}
+.rec-tags a{
+  font-size:13.5px;padding:8px 16px;border-radius:20px;background:var(--panel);
+  border:1px solid var(--line);color:var(--text-2);transition:.18s;box-shadow:var(--shadow);
+}
+.rec-tags a:hover{background:var(--leaf);color:#fdfbf4;border-color:var(--leaf)}
+
+/* 可信度分层 */
+.trust-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.trust-col{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:18px;border-top:4px solid var(--leaf-2);
+}
+.trust-col.mid{border-top-color:var(--grain)}
+.trust-col.low{border-top-color:var(--clay)}
+.trust-col h4{font-size:15px;color:var(--soil);margin-bottom:4px}
+.trust-col .lvl{font-size:11.5px;color:var(--text-3);margin-bottom:12px}
+.trust-col ul li{font-size:13px;color:var(--text-2);padding:6px 0;border-bottom:1px dashed var(--line)}
+.trust-col ul li:last-child{border-bottom:none}
+
+/* 页尾 */
+.site-foot{background:var(--soil);color:#d8ccb8;margin-top:20px}
+.foot-inner{max-width:var(--maxw);margin:0 auto;padding:44px 24px 26px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:32px}
+.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.foot-brand svg{width:32px;height:32px}
+.foot-brand span{font-size:18px;font-weight:800;color:#f4ecdc}
+.foot-desc{font-size:13px;line-height:1.8;color:#a89a83;max-width:280px}
+.foot-col h5{font-size:13px;color:var(--grain-2);margin:0 0 12px;letter-spacing:.06em}
+.foot-col a{display:block;font-size:13px;color:#b3a68f;padding:4px 0;transition:.18s}
+.foot-col a:hover{color:var(--grain-2)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:20px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:12px;color:#8a7e6a;
+}
+.empty-msg{
+  display:none;padding:18px;background:var(--paper-2);border-radius:var(--radius-sm);
+  font-size:14px;color:var(--text-2);text-align:center;margin-top:14px;
+}
+.empty-msg.show{display:block}
+
+@media(max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 260px;gap:24px}
+  .layout-side{position:static;grid-column:1/-1;order:3}
+  .layout-side .side-box{margin-bottom:0}
+  .side-flex{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:32px;padding:48px 24px}
+  .hero-visual{max-width:520px;margin:0 auto}
+  .hero h1{font-size:42px}
+  .cat-grid{grid-template-columns:repeat(4,1fr)}
+  .nav{display:none}
+  .menu-btn{display:block}
+  .head-search input{width:130px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:24px}
+}
+@media(max-width:740px){
+  .layout{grid-template-columns:1fr;padding-top:24px}
+  .layout-side{order:3}
+  .side-flex{grid-template-columns:1fr}
+  .head-inner{padding:0 16px;gap:12px}
+  .brand-name{font-size:17px}
+  .head-search input{width:100px}
+  .hero h1{font-size:34px}
+  .hero-desc{font-size:14.5px}
+  .hero-inner{padding:36px 16px 48px}
+  .container{padding:0 16px}
+  .sec-head h2{font-size:19px}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .trust-cols{grid-template-columns:1fr}
+  .article{padding:22px 18px}
+  .overview{padding:20px 18px}
+  .foot-grid{grid-template-columns:1fr}
+  .update-item{gap:10px;padding:12px 14px}
+  .update-time{width:64px;font-size:11px}
+  .announce{font-size:11.5px}
+  .hero-stats{gap:18px}
+  .hero-stat b{font-size:20px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="announce" role="status">
+    <span class="dot"></span>本周新增<b>「冬藏篇」第 3 集</b>与<b>12 条农事档案</b>，父女协作腌菜全记录已上线
+  </div>
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="brand" href="/#top" aria-label="父耕女儿 首页">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#4a6b3a"/>
+          <path d="M10 34c4-8 10-12 14-12s10 4 14 12" fill="none" stroke="#e3c766" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24 22V10" stroke="#e3c766" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24 14c-3 0-6-2-6-5 3 0 6 2 6 5z" fill="#e3c766"/>
+          <path d="M24 18c3 0 6-2 6-5-3 0-6 2-6 5z" fill="#e3c766"/>
+          <path d="M16 36h16" stroke="#f4ecdc" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">父耕女儿</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="/#overview">企划概览</a>
+        <a href="/#featured">精选记录</a>
+        <a href="/#latest">最新更新</a>
+        <a href="/#channel">频道分类</a>
+        <a href="/#analysis">深度解析</a>
+        <a href="/#faq">常见问答</a>
+      </nav>
+      <div class="head-search">
+        <input type="search" id="siteSearch" placeholder="搜索记录/条目" aria-label="站内搜索">
+      </div>
+      <button class="menu-btn" aria-label="切换导航" onclick="document.querySelector('.nav').style.display=document.querySelector('.nav').style.display==='flex'?'none':'flex'">☰</button>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">🌾 四季农事 · 父女协作记录</span>
+        <h1>父耕女儿</h1>
+        <p class="hero-desc">一档记录父女共同耕作的田园生活视频企划。从春播到冬藏，用镜头留存父亲的手艺与女儿的成长。四年间积累 186 集正片、420 条农事档案，持续更新中。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/#featured">浏览精选记录 →</a>
+          <a class="btn btn-ghost" href="/#latest">查看本周更新</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><b>186</b><span>正片集数</span></div>
+          <div class="hero-stat"><b>420</b><span>农事档案</span></div>
+          <div class="hero-stat"><b>4.8</b><span>社区评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 480 380">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f3e9d2"/>
+              <stop offset="1" stop-color="#e5d5b5"/>
+            </linearGradient>
+            <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#a8b87a"/>
+              <stop offset="1" stop-color="#6f8f56"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="480" height="380" rx="18" fill="url(#sky)"/>
+          <circle cx="380" cy="80" r="38" fill="#e3c766" opacity=".9"/>
+          <path d="M0 250 Q120 200 240 235 T480 220 V380 H0 Z" fill="url(#field)"/>
+          <path d="M0 290 Q140 250 280 275 T480 265 V380 H0 Z" fill="#5a4030" opacity=".22"/>
+          <!-- 田垄 -->
+          <path d="M40 340 Q130 290 220 320" stroke="#3d2b1f" stroke-width="3" fill="none" opacity=".28" stroke-linecap="round"/>
+          <path d="M70 360 Q160 310 250 340" stroke="#3d2b1f" stroke-width="3" fill="none" opacity=".22" stroke-linecap="round"/>
+          <!-- 父亲 -->
+          <g>
+            <circle cx="160" cy="205" r="16" fill="#c9a27a"/>
+            <path d="M144 200 q16 -22 32 0" fill="#3d2b1f"/>
+            <rect x="146" y="222" width="28" height="52" rx="10" fill="#4a6b3a"/>
+            <rect x="146" y="270" width="12" height="42" rx="5" fill="#5a4030"/>
+            <rect x="162" y="270" width="12" height="42" rx="5" fill="#5a4030"/>
+            <!-- 锄头 -->
+            <line x1="190" y1="238" x2="230" y2="300" stroke="#8a6a45" stroke-width="5" stroke-linecap="round"/>
+            <path d="M222 296 l16 8 -6 14 -16 -8z" fill="#93866f"/>
+          </g>
+          <!-- 女儿 -->
+          <g>
+            <circle cx="255" cy="238" r="13" fill="#e0b48c"/>
+            <path d="M241 233 q14 -18 28 0" fill="#3d2b1f"/>
+            <path d="M247 228 q8 -12 16 0" fill="#b5654a"/>
+            <rect x="243" y="252" width="24" height="40" rx="9" fill="#c9a227"/>
+            <rect x="244" y="290" width="10" height="30" rx="5" fill="#5a4030"/>
+            <rect x="257" y="290" width="10" height="30" rx="5" fill="#5a4030"/>
+            <!-- 提篮 -->
+            <path d="M270 270 q18 6 14 22 q-4 12 -18 8" fill="none" stroke="#8a6a45" stroke-width="3"/>
+            <ellipse cx="272" cy="296" rx="14" ry="6" fill="#b5654a" opacity=".9"/>
+          </g>
+          <!-- 稻穗 -->
+          <g stroke="#c9a227" stroke-width="2.4" fill="none" stroke-linecap="round">
+            <path d="M60 300 q-4 -26 8 -40"/>
+            <path d="M60 300 q-4 -26 8 -40" transform="translate(18,6)"/>
+            <path d="M60 300 q-4 -26 8 -40" transform="translate(36,12)"/>
+          </g>
+          <g fill="#c9a227">
+            <ellipse cx="66" cy="270" rx="3" ry="6" transform="rotate(-20 66 270)"/>
+            <ellipse cx="84" cy="276" rx="3" ry="6" transform="rotate(-20 84 276)"/>
+            <ellipse cx="102" cy="282" rx="3" ry="6" transform="rotate(-20 102 282)"/>
+          </g>
+          <!-- 云 -->
+          <g fill="#fff" opacity=".65">
+            <ellipse cx="110" cy="70" rx="40" ry="16"/>
+            <ellipse cx="140" cy="62" rx="28" ry="14"/>
+            <ellipse cx="300" cy="110" rx="34" ry="13"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="layout">
+      <!-- 左侧频道 -->
+      <aside class="layout-side" aria-label="频道导航">
+        <div class="side-flex">
+          <div class="side-box">
+            <div class="side-title">频道索引</div>
+            <ul class="chan-list">
+              <li><a href="/#channel">四季农事<span class="cnt">86</span></a></li>
+              <li><a href="/#channel">父女协作<span class="cnt">64</span></a></li>
+              <li><a href="/#channel">乡村手艺<span class="cnt">42</span></a></li>
+              <li><a href="/#channel">作物图鉴<span class="cnt">38</span></a></li>
+              <li><a href="/#channel">田园餐桌<span class="cnt">56</span></a></li>
+              <li><a href="/#channel">节气记录<span class="cnt">24</span></a></li>
+              <li><a href="/#channel">成长日志<span class="cnt">48</span></a></li>
+              <li><a href="/#channel">邻里故事<span class="cnt">30</span></a></li>
+              <li><a href="/#channel">工具修造<span class="cnt">18</span></a></li>
+              <li><a href="/#channel">身后花絮<span class="cnt">36</span></a></li>
+            </ul>
+          </div>
+          <div class="side-box">
+            <div class="side-title">档案时间线</div>
+            <ul class="timeline-mini">
+              <li><span class="d">11-25</span>腌菜缸封坛记录</li>
+              <li><span class="d">11-21</span>霜降后萝卜入窖</li>
+              <li><span class="d">11-16</span>木犁翻修完成</li>
+              <li><span class="d">11-09</span>冬小麦出苗</li>
+              <li><span class="d">11-03</span>晒场收尾</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <!-- 主内容 -->
+      <div class="main-col">
+
+        <!-- 1 概览 -->
+        <section class="sec" id="overview">
+          <div class="sec-head">
+            <div><h2>企划概览</h2><div class="sub">父耕女儿记录的内容方向与当下值得关注的部分</div></div>
+          </div>
+          <div class="overview">
+            <p><strong>父耕女儿</strong>是一档以父女共同劳作为核心的田园生活视频企划，自 2022 年开拍，按二十四节气推进拍摄。内容不是单纯的田园风光，而是把每一次翻地、播种、管护、收获拆成可回看的农事档案，观众能看清一个作物从下种到上桌的完整链条。</p>
+            <p>目前企划覆盖十个方向：<strong>四季农事</strong>记录春播、夏管、秋收、冬藏的全流程；<strong>父女协作</strong>聚焦两人分工与配合的细节；<strong>乡村手艺</strong>收录编筐、打绳、磨镰、修犁等实用技艺；<strong>作物图鉴</strong>按品种讲解本地适种的蔬菜与杂粮；<strong>田园餐桌</strong>把收成变成家常菜；<strong>节气记录</strong>用镜头对应物候变化。</p>
+            <p>此外还有<strong>成长日志</strong>记录女儿从八岁到十二岁的身高、口音与动手能力变化，<strong>邻里故事</strong>收录周边农户的换工与集市往来，<strong>工具修造</strong>讲老农具的维护与改造，<strong>身后花絮</strong>保留拍摄时的失误与闲聊。2026 年入冬后，企划重心转向储藏与手工，冬藏篇成为近期更新主线。</p>
+            <div class="ov-chips">
+              <a class="chip" href="/#channel">冬藏篇</a>
+              <a class="chip" href="/#channel">腌菜全记录</a>
+              <a class="chip" href="/#channel">老犁翻修</a>
+              <a class="chip" href="/#channel">冬小麦出苗</a>
+              <a class="chip" href="/#channel">萝卜入窖</a>
+              <a class="chip" href="/#channel">节气物候</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2 精选推荐 -->
+        <section class="sec" id="featured">
+          <div class="sec-head">
+            <div><h2>精选记录</h2><div class="sub">近期口碑较高的具体条目，含类型与看点</div></div>
+            <a class="sec-more" href="/#channel">全部记录 →</a>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-img"><img src="https://picsum.photos/seed/fg-dongzang03/400/300" alt="冬藏篇腌菜封坛记录封面" width="400" height="300" loading="lazy"><span class="card-badge">冬藏篇 · 第3集</span></div>
+              <div class="card-body">
+                <h3>腌菜缸封坛全记录</h3>
+                <p>从晒菜、揉盐到压石封坛，父女俩用两天完成三口缸的冬菜腌制，片中给出盐量比例与室温要求。</p>
+                <div class="card-tags"><span class="tag">田园餐桌</span><span class="tag">乡村手艺</span><span class="tag">冬藏</span></div>
+                <div class="card-meta"><span>更新 11-25</span><span class="score">9.2 分</span></div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img"><img src="https://picsum.photos/seed/fg-muli16/400/300" alt="木犁翻修记录封面" width="400" height="300" loading="lazy"><span class="card-badge">工具修造</span></div>
+              <div class="card-body">
+                <h3>老木犁翻修记</h3>
+                <p>用了二十年的木犁出现裂纹，父亲带女儿拆解、换榫、上桐油，片中演示判断木料能否继续使用的三个标准。</p>
+                <div class="card-tags"><span class="tag">工具修造</span><span class="tag">父女协作</span><span class="tag">木工</span></div>
+                <div class="card-meta"><span>更新 11-16</span><span class="score">9.0 分</span></div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img"><img src="https://picsum.photos/seed/fg-luobo11/400/300" alt="霜降后萝卜入窖记录封面" width="400" height="300" loading="lazy"><span class="card-badge">四季农事</span></div>
+              <div class="card-body">
+                <h3>霜降后萝卜入窖</h3>
+                <p>记录萝卜收获后晾晒、切缨、分层入窖的完整流程，重点讲窖内湿度控制与翻检周期，适合家庭小规模储藏参考。</p>
+                <div class="card-tags"><span class="tag">作物图鉴</span><span class="tag">储藏</span><span class="tag">节气记录</span></div>
+                <div class="card-meta"><span>更新 11-21</span><span class="score">8.8 分</span></div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img"><img src="https://picsum.photos/seed/fg-xiaomai08/400/300" alt="冬小麦出苗观察记录封面" width="400" height="300" loading="lazy"><span class="card-badge">作物图鉴</span></div>
+              <div class="card-body">
+                <h3>冬小麦出苗观察</h3>
+                <p>播种后第 18 天，父女俩逐垄清点出苗率，片中讲解补种时机与镇压保墒的具体操作。</p>
+                <div class="card-tags"><span class="tag">四季农事</span><span class="tag">冬小麦</span><span class="tag">田间管理</span></div>
+                <div class="card-meta"><span>更新 11-09</span><span class="score">8.7 分</span></div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img"><img src="https://picsum.photos/seed/fg-biankuang22/400/300" alt="柳条编筐手艺记录封面" width="400" height="300" loading="lazy"><span class="card-badge">乡村手艺</span></div>
+              <div class="card-body">
+                <h3>柳条编筐从选条到收口</h3>
+                <p>父亲示范选条、泡条、起底、收口四步，女儿负责压条与固定，片中给出初学者常见的三个塌底原因。</p>
+                <div class="card-tags"><span class="tag">乡村手艺</span><span class="tag">编筐</span><span class="tag">父女协作</span></div>
+                <div class="card-meta"><span>更新 10-30</span><span class="score">9.1 分</span></div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img"><img src="https://picsum.photos/seed/fg-canfang14/400/300" alt="秋收后田园餐桌记录封面" width="400" height="300" loading="lazy"><span class="card-badge">田园餐桌</span></div>
+              <div class="card-body">
+                <h3>秋收后的一桌家常菜</h3>
+                <p>用当天收的南瓜、豆角和鸡蛋做四道菜，女儿负责烧火与择菜，片中记录柴火灶控火的实际手感。</p>
+                <div class="card-tags"><span class="tag">田园餐桌</span><span class="tag">柴火灶</span><span class="tag">秋收</span></div>
+                <div class="card-meta"><span>更新 11-03</span><span class="score">8.6 分</span></div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img"><img src="https://picsum.photos/seed/fg-jieqi19/400/300" alt="立冬节气物候记录封面" width="400" height="300" loading="lazy"><span class="card-badge">节气记录</span></div>
+              <div class="card-body">
+                <h3>立冬物候与农事清单</h3>
+                <p>按立冬前后十天的物候变化，列出需要完成的六项农事，父女逐项打勾，片中附手写清单特写。</p>
+                <div class="card-tags"><span class="tag">节气记录</span><span class="tag">立冬</span><span class="tag">农事清单</span></div>
+                <div class="card-meta"><span>更新 11-07</span><span class="score">8.9 分</span></div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img"><img src="https://picsum.photos/seed/fg-chengzhang27/400/300" alt="女儿成长日志记录封面" width="400" height="300" loading="lazy"><span class="card-badge">成长日志</span></div>
+              <div class="card-body">
+                <h3>从八岁到十二岁的量身高</h3>
+                <p>把四年间门框上的身高刻度剪成合集，穿插女儿第一次独立扶犁、第一次掌勺的片段，是企划里情感浓度较高的一集。</p>
+                <div class="card-tags"><span class="tag">成长日志</span><span class="tag">父女协作</span><span class="tag">合集</span></div>
+                <div class="card-meta"><span>更新 10-26</span><span class="score">9.4 分</span></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 3 最新更新 -->
+        <section class="sec" id="latest">
+          <div class="sec-head">
+            <div><h2>最新更新</h2><div class="sub">11 月以来上线与排期中的具体条目</div></div>
+          </div>
+          <div class="update-list" id="updateList">
+            <div class="update-item" data-key="腌菜 冬藏 封坛">
+              <span class="update-time">今天 09:30</span>
+              <div class="update-main"><h4>冬藏篇第 3 集「腌菜缸封坛」上线</h4><p>三口缸全部封坛，附盐量比例与压石重量说明</p></div>
+              <span class="update-type">正片</span>
+            </div>
+            <div class="update-item" data-key="萝卜 入窖 储藏">
+              <span class="update-time">11-25 08:10</span>
+              <div class="update-main"><h4>农事档案 420 号：萝卜窖翻检记录</h4><p>入窖第七天首次翻检，湿度计读数与坏损统计</p></div>
+              <span class="update-type">档案</span>
+            </div>
+            <div class="update-item" data-key="冬小麦 出苗 补种">
+              <span class="update-time">11-24 19:40</span>
+              <div class="update-main"><h4>冬小麦补种片段补发</h4><p>东头两垄出苗率不足，补种与镇压操作完整呈现</p></div>
+              <span class="update-type">片段</span>
+            </div>
+            <div class="update-item" data-key="木犁 修造 工具">
+              <span class="update-time">11-23 21:10</span>
+              <div class="update-main"><h4>工具修造：木犁榫卯更换图文版</h4><p>把第 16 集的换榫过程拆成 12 张步骤图，便于对照</p></div>
+              <span class="update-type">图文</span>
+            </div>
+            <div class="update-item" data-key="邻里 集市 换工">
+              <span class="update-time">11-22 17:20</span>
+              <div class="update-main"><h4>邻里故事：初冬集市换工记录</h4><p>记录三家农户的换工约定与集市上的种子交易</p></div>
+              <span class="update-type">正片</span>
+            </div>
+            <div class="update-item" data-key="花絮 拍摄 失误">
+              <span class="update-time">11-20 20:00</span>
+              <div class="update-main"><h4>身后花絮第 36 期：封坛当天翻车合集</h4><p>盐水洒了一地、坛口没压实的现场与补救过程</p></div>
+              <span class="update-type">花絮</span>
+            </div>
+            <div class="update-item" data-key="节气 小雪 物候">
+              <span class="update-time">11-19 08:30</span>
+              <div class="update-main"><h4>节气记录：小雪前后物候对照</h4><p>连续七天同机位拍摄，呈现地表封冻的时间节点</p></div>
+              <span class="update-type">档案</span>
+            </div>
+            <div class="update-item" data-key="南瓜 餐桌 柴火灶">
+              <span class="update-time">11-17 18:45</span>
+              <div class="update-main"><h4>田园餐桌：南瓜的四种吃法</h4><p>蒸、炖、煎、晒干，同一种收成的不同处理</p></div>
+              <span class="update-type">正片</span>
+            </div>
+            <div class="update-item" data-key="女儿 成长 手艺">
+              <span class="update-time">11-15 19:15</span>
+              <div class="update-main"><h4>成长日志：女儿第一次独立收口编筐</h4><p>从压条到收口全程独立完成，用时 47 分钟</p></div>
+              <span class="update-type">正片</span>
+            </div>
+            <div class="update-item" data-key="种子 图鉴 品种">
+              <span class="update-time">11-12 10:20</span>
+              <div class="update-main"><h4>作物图鉴更新：本地三种越冬菠菜对比</h4><p>耐寒性、抽薹时间与口感差异的实测记录</p></div>
+              <span class="update-type">档案</span>
+            </div>
+            <div class="update-item" data-key="预告 冬藏 排期">
+              <span class="update-time">11-10 12:00</span>
+              <div class="update-main"><h4>冬藏篇后续三集排期公布</h4><p>地窖整理、手工粉丝、腊味制作分别定档</p></div>
+              <span class="update-type">预告</span>
+            </div>
+            <div class="update-item" data-key="晒场 收尾 秋收">
+              <span class="update-time">11-03 16:40</span>
+              <div class="update-main"><h4>晒场收尾：最后一批豆类入库</h4><p>秋收正式结束，晒场清扫与工具归位一并记录</p></div>
+              <span class="update-type">片段</span>
+            </div>
+          </div>
+          <div class="empty-msg" id="emptyMsg">没有找到匹配的记录，换个词试试，比如「腌菜」「萝卜」「木犁」。</div>
+        </section>
+
+        <!-- 4 分类入口 -->
+        <section class="sec" id="channel">
+          <div class="sec-head">
+            <div><h2>频道分类</h2><div class="sub">按内容方向定位，点击进入对应栏目</div></div>
+          </div>
+          <div class="cat-grid">
+            <a class="cat-card" href="/#latest"><span class="cat-icon">🌱</span><span class="cat-name">四季农事</span><span class="cat-desc">播种到冬藏</span></a>
+            <a class="cat-card" href="/#latest"><span class="cat-icon">🤝</span><span class="cat-name">父女协作</span><span class="cat-desc">分工与配合</span></a>
+            <a class="cat-card" href="/#latest"><span class="cat-icon">🧺</span><span class="cat-name">乡村手艺</span><span class="cat-desc">编筐磨镰修犁</span></a>
+            <a class="cat-card" href="/#latest"><span class="cat-icon">📖</span><span class="cat-name">作物图鉴</span><span class="cat-desc">品种与适种</span></a>
+            <a class="cat-card" href="/#latest"><span class="cat-icon">🍲</span><span class="cat-name">田园餐桌</span><span class="cat-desc">收成变家常菜</span></a>
+            <a class="cat-card" href="/#latest"><span class="cat-icon">🌾</span><span class="cat-name">节气记录</span><span class="cat-desc">物候与农事清单</span></a>
+            <a class="cat-card" href="/#latest"><span class="cat-icon">📏</span><span class="cat-name">成长日志</span><span class="cat-desc">四年身高与手艺</span></a>
+            <a class="cat-card" href="/#latest"><span class="cat-icon">🏘️</span><span class="cat-name">邻里故事</span><span class="cat-desc">换工与集市</span></a>
+          </div>
+        </section>
+
+        <!-- 5 深度解析 -->
+        <section class="sec" id="analysis">
+          <div class="sec-head">
+            <div><h2>深度解析</h2><div class="sub">怎么判断一集农事记录值不值得花时间</div></div>
+          </div>
+          <article class="article">
+            <h3>农事记录的三类内容，投入产出完全不同</h3>
+            <p>父耕女儿的内容看似都是田园日常，实际可以分成三类，观看成本和收获也不同。第一类是<strong>流程型记录</strong>，比如腌菜封坛、萝卜入窖、冬小麦补种，一集围绕一件事从头做到尾，信息密度最高，适合带着具体问题来看。第二类是<strong>技艺型记录</strong>，比如编筐、换榫、磨镰，重点在手上的动作，需要反复暂停观察，适合边看边学。第三类是<strong>生活型记录</strong>，比如成长日志、邻里故事、身后花絮，信息松散但情感完整，适合放松时连续播放。</p>
+            <p>区分方法很简单：看标题里有没有明确的动作对象。带「封坛」「入窖」「补种」「换榫」这类具体动作的，基本属于前两类；带「一桌」「一天」「这一年」的，多半是第三类。这个判断能帮你快速决定是认真看还是当背景音。</p>
+
+            <h3>判断一集流程记录是否值得细看，看四个点</h3>
+            <ul>
+              <li><strong>有没有给出可复现的数字。</strong>盐量比例、压石重量、窖内湿度、补种间距，这类数字是流程记录的核心价值。只拍动作不给数字的集数，参考价值会打折。</li>
+              <li><strong>有没有呈现失败环节。</strong>封坛当天盐水洒地、坛口没压实这类翻车片段，往往比顺利的部分更有信息量，因为观众最可能在这里出错。</li>
+              <li><strong>有没有交代前置条件。</strong>同样是萝卜入窖，窖深、土质、当地最低气温不同，做法就不同。片中如果只讲步骤不讲条件，直接照搬的风险较高。</li>
+              <li><strong>父女分工是否清楚。</strong>哪些环节父亲做、哪些交给女儿独立完成，能反映这项手艺的真实难度。女儿能独立收口编筐，说明这一步对手部力量要求不算高。</li>
+            </ul>
+
+            <h3>技艺型内容与生活型内容的比较</h3>
+            <p>两类内容在观看方式上差别明显。技艺型适合<strong>单集精看</strong>，一集 15 到 25 分钟，暂停次数多，看完要做笔记；生活型适合<strong>连续播放</strong>，单集信息量低，但连着看能感受到季节推进和孩子的变化。如果你只有碎片时间，优先看技艺型，因为它的信息不会因为中断而丢失；如果有整块时间，生活型的连续感更值回时间。</p>
+            <div class="quote"><b>一个实用判断：</b>看一集之前先拉到结尾三十秒。流程型记录通常在结尾复述关键数字，技艺型会给出成品特写，生活型则常以一句日常对话收尾。结尾形式基本决定了这一集的类型。</div>
+
+            <h3>作物图鉴与节气记录的用法差异</h3>
+            <p>作物图鉴解决的是「种什么」的问题，比如本地三种越冬菠菜在耐寒性、抽薹时间和口感上的实测对比，属于选种前的决策参考。节气记录解决的是「什么时候做什么」的问题，比如立冬前后需要完成的六项农事，属于时间表。两者配合使用效果最好：先从图鉴确定品种，再按节气记录安排农事顺序。</p>
+            <p>需要注意的是，这两类内容的地域性很强。企划所在地的气候条件决定了播种窗口和储藏方式，跨区域参考时要先对照自己的无霜期和最低气温，不能直接照搬日期。</p>
+
+            <h3>哪些内容适合反复回看</h3>
+            <p>工具修造和乡村手艺是最耐回看的两类。木犁翻修里判断木料能否继续使用的三个标准、柳条编筐里三个塌底原因，这类内容每次重看都能发现上次忽略的细节。相比之下，生活型内容回看价值较低，更适合按时间顺序一次性看完。如果你刚开始接触这个企划，建议从工具修造和乡村手艺入手，再回到四季农事按季节顺序补看。</p>
+          </article>
+        </section>
+
+        <!-- 6 体验指南 -->
+        <section class="sec" id="guide">
+          <div class="sec-head">
+            <div><h2>观看路径</h2><div class="sub">第一次接触从哪看起，按什么顺序推进</div></div>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="step-no">1</div>
+              <div class="step-body"><h4>先看一集技艺型，判断是否合口味</h4><p>推荐「柳条编筐从选条到收口」，节奏清楚、成品明确，15 分钟能判断自己是否喜欢这种记录方式。</p></div>
+            </div>
+            <div class="step">
+              <div class="step-no">2</div>
+              <div class="step-body"><h4>再按当前季节补流程型记录</h4><p>入冬就看腌菜封坛、萝卜入窖；春天回来补春播。跟着季节看，代入感最强，也最容易用上。</p></div>
+            </div>
+            <div class="step">
+              <div class="step-no">3</div>
+              <div class="step-body"><h4>用作物图鉴解决具体选种问题</h4><p>先确定自己要种什么，再看对应图鉴里的耐寒性、抽薹时间和口感对比，不要跳过实测数据。</p></div>
+            </div>
+            <div class="step">
+              <div class="step-no">4</div>
+              <div class="step-body"><h4>最后补生活型内容，感受时间跨度</h4><p>成长日志、邻里故事适合连着看，能补上流程记录里看不到的人物关系与季节连续感。</p></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7 FAQ -->
+        <section class="sec" id="faq">
+          <div class="sec-head">
+            <div><h2>常见问答</h2><div class="sub">关于更新节奏、类型区别与入门的六个问题</div></div>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>父耕女儿一般多久更新一次？</summary>
+              <div class="ans">正片通常每周 1 到 2 集，农事档案按实际农时推送，忙季可能一周三更，冬闲期会放缓。冬藏篇这类连续企划会提前公布三集排期，比如 11 月 10 日就公布了地窖整理、手工粉丝、腊味制作的具体档期。</div>
+            </details>
+            <details>
+              <summary>流程型记录和技艺型记录有什么区别？</summary>
+              <div class="ans">流程型讲的是一件事从开始到结束的完整链条，比如腌菜从晒菜到封坛，重点是顺序和数字；技艺型讲的是手上的动作，比如编筐的起底与收口，重点是手法和常见错误。前者适合查做法，后者适合学手艺。</div>
+            </details>
+            <details>
+              <summary>第一次看，从哪一集开始比较好？</summary>
+              <div class="ans">建议先看「柳条编筐从选条到收口」或「老木犁翻修记」，两集结构清楚、成品明确。如果对种植更感兴趣，可以直接看「冬小麦出苗观察」，能快速了解这个企划的记录方式。</div>
+            </details>
+            <details>
+              <summary>片中的农事做法能直接照搬到其他地区吗？</summary>
+              <div class="ans">不能直接照搬。企划所在地的气候条件决定了播种窗口和储藏方式，跨区域参考时要先对照自己的无霜期和最低气温。比如萝卜入窖的湿度控制，在更干燥的地区需要调整翻检周期。</div>
+            </details>
+            <details>
+              <summary>作物图鉴里的品种对比依据是什么？</summary>
+              <div class="ans">主要看三项：耐寒性、抽薹时间和口感。耐寒性通过越冬存活率体现，抽薹时间记录到具体日期，口感则是采收后同一天内的对比试吃。三项都是同一块地、同一批次种植，可比性较强。</div>
+            </details>
+            <details>
+              <summary>成长日志和四季农事有什么不同？</summary>
+              <div class="ans">四季农事以作物和农时为主线，人物是辅助；成长日志以女儿的变化为主线，农事是背景。前者信息密度高，适合带着问题看；后者情感连续性强，适合按时间顺序连着看。</div>
+            </details>
+          </div>
+        </section>
+
+        <!-- 8 用户评论 -->
+        <section class="sec" id="comments">
+          <div class="sec-head">
+            <div><h2>用户评论</h2><div class="sub">来自社区的具体观看反馈</div></div>
+          </div>
+          <div class="comments">
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#4a6b3a">山</span><span class="cmt-name">山坳里的风</span><span class="cmt-date">11-25</span></div><p>腌菜封坛那集的盐量比例是真有用，我按 3% 试了一缸，第三天出水正常。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#b5654a">麦</span><span class="cmt-name">麦田守望1987</span><span class="cmt-date">11-25</span></div><p>木犁翻修看了三遍，换榫那段的特写给得够近。就是桐油刷几遍没讲清楚。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#c9a227">小</span><span class="cmt-name">小满不忙</span><span class="cmt-date">11-24</span></div><p>女儿独立收口编筐那段有点感动，47 分钟剪成八分钟，节奏把握得好。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#6f8f56">豆</span><span class="cmt-name">豆角架下</span><span class="cmt-date">11-24</span></div><p>萝卜入窖讲得细，但我们这边冬天没那么冷，翻检周期得自己调。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#5a4030">老</span><span class="cmt-name">老周种菜</span><span class="cmt-date">11-23</span></div><p>越冬菠菜对比那期很实在，耐寒性差距比我想的大，明年换品种。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#4a6b3a">南</span><span class="cmt-name">南坡二婶</span><span class="cmt-date">11-23</span></div><p>花絮比正片好看，盐水洒一地那段笑死，但确实提醒我坛口要压实。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#b5654a">一</span><span class="cmt-name">一只慢羊</span><span class="cmt-date">11-22</span></div><p>成长日志合集看哭了。四年门框上的刻度，比任何解说都有力量。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#c9a227">土</span><span class="cmt-name">土豆炖一切</span><span class="cmt-date">11-22</span></div><p>南瓜四种吃法里晒干那条第一次见，准备试试，就是天气不好把握。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#6f8f56">晴</span><span class="cmt-name">晴天收豆子</span><span class="cmt-date">11-21</span></div><p>邻里换工那集信息量偏低，感觉可以再多讲讲换工怎么算工分。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#5a4030">犁</span><span class="cmt-name">犁沟边边</span><span class="cmt-date">11-20</span></div><p>冬小麦补种那段补发了，出苗率不足的原因分析得挺清楚。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#4a6b3a">竹</span><span class="cmt-name">竹篮打水</span><span class="cmt-date">11-19</span></div><p>编筐三个塌底原因，我中了两个，起底没压紧真的是通病。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#b5654a">菜</span><span class="cmt-name">菜园子里的人</span><span class="cmt-date">11-18</span></div><p>节气记录同机位连拍七天，地表封冻那天看得出来，做得很扎实。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#c9a227">半</span><span class="cmt-name">半亩方塘</span><span class="cmt-date">11-17</span></div><p>整体不错，就是有些集数口音重，字幕偶尔漏字，希望校对一下。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#6f8f56">拾</span><span class="cmt-name">拾穗的下午</span><span class="cmt-date">11-16</span></div><p>柴火灶控火那段很实用，火候判断讲得比菜谱书明白。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#5a4030">冬</span><span class="cmt-name">冬藏准备中</span><span class="cmt-date">11-15</span></div><p>地窖整理那集什么时候上？萝卜已经入窖了，等着对照湿度控制。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#4a6b3a">林</span><span class="cmt-name">林间小路</span><span class="cmt-date">11-14</span></div><p>喜欢这种不刻意煽情的记录方式，父亲话不多，但手上功夫都在。</p></div>
+          </div>
+        </section>
+
+        <!-- 9 相关资讯 -->
+        <section class="sec" id="news">
+          <div class="sec-head">
+            <div><h2>相关资讯</h2><div class="sub">企划动态与社区讨论焦点</div></div>
+          </div>
+          <div class="news-grid">
+            <article class="news-card">
+              <img src="https://picsum.photos/seed/fg-news-dongzang/600/400" alt="冬藏篇排期公布资讯配图" width="600" height="400" loading="lazy">
+              <div class="news-body"><h4>冬藏篇后续三集排期公布</h4><p>地窖整理、手工粉丝、腊味制作分别定档 11 月底至 12 月初。</p><span class="news-date">2026-11-10</span></div>
+            </article>
+            <article class="news-card">
+              <img src="https://picsum.photos/seed/fg-news-luobo/600/400" alt="萝卜储藏档案更新资讯配图" width="600" height="400" loading="lazy">
+              <div class="news-body"><h4>农事档案突破 420 条</h4><p>萝卜窖翻检记录成为第 420 号档案，储藏类内容占比升至两成。</p><span class="news-date">2026-11-25</span></div>
+            </article>
+            <article class="news-card">
+              <img src="https://picsum.photos/seed/fg-news-bochai/600/400" alt="越冬菠菜对比资讯配图" width="600" height="400" loading="lazy">
+              <div class="news-body"><h4>越冬菠菜对比引发选种讨论</h4><p>三种本地品种的耐寒性实测数据被社区多次引用。</p><span class="news-date">2026-11-12</span></div>
+            </article>
+            <article class="news-card">
+              <img src="https://picsum.photos/seed/fg-news-muli/600/400" alt="木犁修造图文版资讯配图" width="600" height="400" loading="lazy">
+              <div class="news-body"><h4>木犁榫卯更换图文版上线</h4><p>12 张步骤图补足视频中不易暂停观察的细节。</p><span class="news-date">2026-11-23</span></div>
+            </article>
+            <article class="news-card">
+              <img src="https://picsum.photos/seed/fg-news-jishi/600/400" alt="初冬集市换工资讯配图" width="600" height="400" loading="lazy">
+              <div class="news-body"><h4>邻里故事新增集市换工题材</h4><p>记录三家农户的换工约定与种子交易，社区讨论工分怎么算。</p><span class="news-date">2026-11-22</span></div>
+            </article>
+            <article class="news-card">
+              <img src="https://picsum.photos/seed/fg-news-huaxu/600/400" alt="身后花絮第36期资讯配图" width="600" height="400" loading="lazy">
+              <div class="news-body"><h4>身后花絮第 36 期上线</h4><p>封坛当天翻车合集，盐水洒地与坛口补救全程记录。</p><span class="news-date">2026-11-20</span></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10 相关推荐 -->
+        <section class="sec" id="related">
+          <div class="sec-head">
+            <div><h2>相关推荐</h2><div class="sub">延伸方向与具体条目索引</div></div>
+          </div>
+          <div class="rec-tags">
+            <a href="/#latest">冬藏篇排期</a>
+            <a href="/#latest">地窖整理</a>
+            <a href="/#latest">手工粉丝</a>
+            <a href="/#latest">腊味制作</a>
+            <a href="/#latest">越冬菠菜对比</a>
+            <a href="/#latest">木犁榫卯更换</a>
+            <a href="/#latest">柳条编筐起底</a>
+            <a href="/#latest">柴火灶控火</a>
+          </div>
+        </section>
+
+        <!-- 11 可信度分层 -->
+        <section class="sec" id="trust">
+          <div class="sec-head">
+            <div><h2>内容可信度分层</h2><div class="sub">不同条目可参考的程度不一样，按此判断</div></div>
+          </div>
+          <div class="trust-cols">
+            <div class="trust-col">
+              <h4>可直接参照</h4>
+              <div class="lvl">有数字、有前置条件、有失败环节</div>
+              <ul>
+                <li>腌菜缸封坛全记录</li>
+                <li>霜降后萝卜入窖</li>
+                <li>冬小麦出苗观察</li>
+                <li>越冬菠菜对比实测</li>
+              </ul>
+            </div>
+            <div class="trust-col mid">
+              <h4>需结合本地条件</h4>
+              <div class="lvl">方法清楚，但地域差异较大</div>
+              <ul>
+                <li>立冬物候与农事清单</li>
+                <li>南瓜的四种吃法</li>
+                <li>晒场收尾与豆类入库</li>
+              </ul>
+            </div>
+            <div class="trust-col low">
+              <h4>以观看为主</h4>
+              <div class="lvl">信息松散，情感与记录价值更高</div>
+              <ul>
+                <li>成长日志身高合集</li>
+                <li>邻里集市换工记录</li>
+                <li>身后花絮翻车合集</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 右侧辅助栏 -->
+      <aside aria-label="热门与更新">
+        <div class="side-box">
+          <div class="side-title">本周热榜</div>
+          <ul class="hot-list">
+            <li><span class="no">1</span><div><div class="t">腌菜缸封坛全记录</div><div class="m">9.2 分 · 今日上线</div></div></li>
+            <li><span class="no">2</span><div><div class="t">老木犁翻修记</div><div class="m">9.0 分 · 11-16</div></div></li>
+            <li><span class="no">3</span><div><div class="t">从八岁到十二岁的量身高</div><div class="m">9.4 分 · 合集</div></div></li>
+            <li><span class="no">4</span><div><div class="t">柳条编筐从选条到收口</div><div class="m">9.1 分 · 手艺</div></div></li>
+            <li><span class="no">5</span><div><div class="t">霜降后萝卜入窖</div><div class="m">8.8 分 · 储藏</div></div></li>
+            <li><span class="no">6</span><div><div class="t">立冬物候与农事清单</div><div class="m">8.9 分 · 节气</div></div></li>
+          </ul>
+        </div>
+        <div class="side-box">
+          <div class="side-title">更新提醒</div>
+          <ul class="timeline-mini">
+            <li><span class="d">11-27 预告</span>地窖整理（冬藏篇第 4 集）</li>
+            <li><span class="d">12-02 预告</span>手工粉丝制作</li>
+            <li><span class="d">12-09 预告</span>腊味制作与挂晾</li>
+            <li><span class="d">11-25 已上</span>腌菜缸封坛全记录</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="22" fill="#6f8f56"/>
+            <path d="M10 34c4-8 10-12 14-12s10 4 14 12" fill="none" stroke="#e3c766" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M24 22V10" stroke="#e3c766" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M24 14c-3 0-6-2-6-5 3 0 6 2 6 5z" fill="#e3c766"/>
+            <path d="M24 18c3 0 6-2 6-5-3 0-6 2-6 5z" fill="#e3c766"/>
+          </svg>
+          <span>父耕女儿</span>
+        </div>
+        <p class="foot-desc">记录父女共同耕作的田园生活视频企划，按二十四节气推进，坚持记录真实的农事流程与乡村手艺。</p>
+      </div>
+      <div class="foot-col">
+        <h5>内容频道</h5>
+        <a href="/#channel">四季农事</a>
+        <a href="/#channel">父女协作</a>
+        <a href="/#channel">乡村手艺</a>
+        <a href="/#channel">作物图鉴</a>
+      </div>
+      <div class="foot-col">
+        <h5>栏目入口</h5>
+        <a href="/#featured">精选记录</a>
+        <a href="/#latest">最新更新</a>
+        <a href="/#analysis">深度解析</a>
+        <a href="/#guide">观看路径</a>
+      </div>
+      <div class="foot-col">
+        <h5>社区</h5>
+        <a href="/#comments">用户评论</a>
+        <a href="/#news">相关资讯</a>
+        <a href="/#related">相关推荐</a>
+        <a href="/#faq">常见问答</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2022–2026 父耕女儿 · 田园生活视频企划</span>
+      <span>页面所示评分、热度与集数为社区示例数据，实际以各条目页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input=document.getElementById('siteSearch');
+  var list=document.getElementById('updateList');
+  var empty=document.getElementById('emptyMsg');
+  if(!input||!list) return;
+  var items=list.querySelectorAll('.update-item');
+  input.addEventListener('input',function(){
+    var q=input.value.trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(el){
+      var key=(el.getAttribute('data-key')||'')+' '+el.textContent.toLowerCase();
+      var ok=!q||key.indexOf(q)>-1;
+      el.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+  });
+  input.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){input.value='';input.dispatchEvent(new Event('input'));}
+  });
+})();
+</script>
+</body>
+              </html>
